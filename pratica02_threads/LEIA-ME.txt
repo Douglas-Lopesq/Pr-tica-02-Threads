@@ -1,0 +1,11 @@
+Prática 2 — Threads
+
+1. Se você já tem a pasta do so.sh das aulas, copie só a pasta "pratica2" para dentro dela.
+   Se não tem, use esta pasta (pratica02_threads) como pasta do laboratório.
+2. Abra um terminal nesta pasta e rode ./so.sh (Windows: .\so.ps1).
+3. Dentro do container:
+     cd /so/pratica2
+     gcc -Wall -Wextra -O2 -pthread -o threads threads.c
+     ./threads                 (lista os comandos)
+     ./threads SUAMATRICULA    (seus parâmetros)
+4. Siga o roteiro em PDF.
